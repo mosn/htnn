@@ -19,7 +19,7 @@ module mosn.io/htnn/types
 // a non-release version of mosn.io/htnn/xxx module, you may need to manually update the
 // dependency yourself, such as using replace in go.mod
 
-go 1.22
+go 1.25.0
 
 require (
 	github.com/agiledragon/gomonkey/v2 v2.11.0
@@ -29,7 +29,7 @@ require (
 	github.com/google/cel-go v0.20.1
 	github.com/open-policy-agent/opa v0.68.0
 	github.com/stretchr/testify v1.9.0
-	golang.org/x/text v0.21.0
+	golang.org/x/text v0.39.0
 	google.golang.org/genproto/googleapis/api v0.0.0-20240701130421-f6361c86f094
 	google.golang.org/protobuf v1.35.1
 	istio.io/api v1.21.2
